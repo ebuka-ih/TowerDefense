@@ -1,0 +1,4 @@
+name: TowerDefense
+version: '1.0-SNAPSHOT'
+main: org.willum.towerDefense.TowerDefense
+api-version: '1.21'
